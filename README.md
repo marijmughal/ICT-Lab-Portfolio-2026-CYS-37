@@ -19,3 +19,4 @@ This repository will be updated as I complete more lab tasks.
 ---
 *Learning by doing, one lab at a time!* 
 *Created by Marij Masood*
+This repository contains my ICT laboratory work and practical assignments.
